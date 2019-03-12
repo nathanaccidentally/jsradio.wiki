@@ -1,1 +1,1 @@
-Welcome to the jsradio wiki!
+Hello and welcome to the JSRadio wiki!
